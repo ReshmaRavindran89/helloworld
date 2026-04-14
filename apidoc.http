@@ -1,0 +1,16 @@
+# api call for hello world view
+###
+GET http://127.0.0.1:8000/api/helloworld/
+Accept: application/json
+
+# api call for good morning view
+###
+GET http://127.0.0.1:8000/api/goodmorning/
+Accept: application/json
+
+# api call for good afternoon view 
+###
+GET http://127.0.0.1:8000/api/goodafternoon/
+Accept: application/json
+
+
